@@ -1,0 +1,5 @@
+# Shell scripts must use LF line endings (otherwise Mac/Linux bash chokes)
+*.sh text eol=lf
+
+# Default text behavior
+* text=auto
